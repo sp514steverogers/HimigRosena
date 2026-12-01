@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Himig Rosena</title>
+  <style>
+    body {
+      margin: 0;
+      background-color: #ffffff;
+    }
+
+    .navbar {
+      background-color: white;
+      padding: 15px 50px;
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+
+    .navbar img {
+      height: 40px;
+      width: auto;
+      padding-right: 19px; 
+      border-right: 2px solid #7a2868; 
+    }
+
+    .navbar a {
+      color: #7a2868;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.2s ease;
+      scale: 1;
+    }
+
+    .navbar a:hover {
+      color: #b92a72;
+      scale: 1.2;
+    }
+
+    .chronologicalorder {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      max-width: 1200px;
+      margin: 40px auto 20px auto;
+      padding: 0 20px;
+      color: #4e0022;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .chronologicalorder h1 {
+      margin: 0 0 4px 0;
+      color: #7a2868;
+      font-size: 49px;
+      letter-spacing: 1px;
+    }
+
+    .chronologicalorder p {
+      margin: 0;
+    }
+
+    .chronologicalorder::before,
+    .chronologicalorder::after {
+      content: "";
+      display: block;
+      width: 100%;
+      max-width: 2150px;
+      height: 2px;
+      background-color: #7a2868;
+      opacity: 0.35;
+    }
+
+    .chronologicalorder::before {
+      margin-bottom: 30px;
+    }
+
+    .chronologicalorder::after {
+      margin-top: 30px;
+    }
+    
+    .contact-wrapper {
+      max-width: 650px;
+      margin: 20px auto 60px auto;
+      padding: 35px 40px;
+      border: 2px solid rgba(122, 40, 104, 0.2);
+      border-radius: 12px;
+      background-color: #fffafd;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      margin-bottom: 20px;
+    }
+
+    .form-group label {
+      color: #7a2868;
+      font-weight: bold;
+      font-size: 14px;
+      letter-spacing: 0.5px;
+      margin-bottom: 6px;
+    }
+
+    .contact-wrapper input[type="text"],
+    .contact-wrapper input[type="email"],
+    .contact-wrapper textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1.5px solid rgba(122, 40, 104, 0.35);
+      border-radius: 8px;
+      font-size: 15px;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #4e0022;
+      background-color: #ffffff;
+      box-sizing: border-box;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .contact-wrapper input:focus,
+    .contact-wrapper textarea:focus {
+      outline: none;
+      border-color: #b92a72;
+      box-shadow: 0 0 0 3px rgba(185, 42, 114, 0.15);
+    }
+
+    .contact-wrapper textarea {
+      min-height: 140px;
+      resize: vertical;
+    }
+
+    .submit-btn {
+      width: 100%;
+      padding: 14px;
+      border: none;
+      border-radius: 8px;
+      background-image: linear-gradient(90deg, #7a2868, #b92a72);
+      color: #ffffff;
+      font-size: 16px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      cursor: pointer;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    .submit-btn:hover {
+      opacity: 0.92;
+      transform: translateY(-2px);
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <img src="logo.png" alt="Himig Rosena Logo">
+    <a href="index.html">HOME</a>
+    <a href="abouthimig.html">ABOUT</a>
+    <a href="galleryhimig.html">GALLERY</a>
+  </nav>
+
+  <div class="chronologicalorder">
+    <h1><i>CONTACT US</i></h1>
+    <p><i>Write a message regarding any concerns you have about the choir.</i></p>
+  </div>
+
+  <div class="contact-wrapper">
+    <form action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="588c48bd-16f5-4457-9234-0adc5ae96ef9">
+
+      <div class="form-group">
+        <label for="name">FULL NAME</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">EMAIL ADDRESS</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+      </div>
+
+      <div class="form-group">
+        <label for="message">MESSAGE</label>
+        <textarea id="message" name="message" placeholder="Write your inquiry or message here..." required></textarea>
+      </div>
+
+      <button type="submit" class="submit-btn">SEND MESSAGE</button>
+    </form>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Himig Rosena CAPSTONE</title>
+  <style>
+    body {
+      margin: 0;
+    }
+
+    .chronologicalorder {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      max-width: 1200px;
+      margin: 40px auto 20px auto;
+      padding: 0 20px;
+      color: #4e0022;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .chronologicalorder h3 {
+      margin: 0 0 4px 0;
+      color: #7a2868;
+      font-size: 24px;
+      letter-spacing: 1px;
+    }
+
+    .chronologicalorder p {
+      margin: 0;
+      font-size: 14px;
+      color: #4e0022;
+    }
+
+    .chronologicalorder::after {
+      content: "";
+      display: block;
+      width: 100%;
+      max-width: 1400px;
+      height: 2px;
+      margin-top: 30px;
+      background-color: #7a2868;
+      opacity: 0.35;
+    }
+
+    .chronologicalorder::before {
+      content: "";
+      display: block;
+      width: 100%;
+      max-width: 1400px;
+      height: 2px;
+      margin-bottom: 30px;
+      background-color: #7a2868;
+      opacity: 0.35;
+    }
+
+    .navbar {
+      background-color: white;
+      padding: 15px 50px;
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+
+    .navbar img {
+      height: 40px;
+      width: auto;
+      padding-right: 19px; 
+      border-right: 2px solid #7a2868; 
+    }
+
+    .navbar a {
+      color: #7a2868;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.2s ease;
+      scale: 1;
+    }
+
+    .navbar a:hover {
+      color: #b92a72;
+      scale: 1.2;
+    }
+
+    .banner {
+      background-color: #7a2868;
+      background-image: linear-gradient(rgba(91, 0, 38, 0.893), rgba(223, 52, 137, 0.6)), url('rosenagallerybanner.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 390px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+
+    -webkit-mask-image: linear-gradient(
+     to bottom,
+      transparent 0%,
+     black 18%,
+     black 82%,
+      transparent 100%
+    );
+      mask-image: linear-gradient(
+      to bottom,
+        transparent 0%,
+       black 18%,
+       black 82%,
+      transparent 100%
+    );
+    }
+
+    .banner h1 {
+      font-size: 48px;
+      margin: 0 0 8px 0;
+      font-family: Georgia, 'Times New Roman', serif;
+      font-variant: small-caps;
+    }
+
+    .banner h3 {
+      font-size: 35px;
+      margin: 0 0 8px 0;
+      font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .banner p {
+      font-size: 14px;
+      margin: 0;
+      letter-spacing: 0.5px;
+      font-family:dlsz
+    }
+
+    .feature-row {
+      display: flex;
+      align-items: center;
+      gap: 30px;           
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    .feature-row img {
+      width: 500px;       
+      max-width: 48%;      
+      height: auto;        
+      border-radius: 8px;
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+
+    .feature-text h3 {
+      margin: 0 0 8px 0;
+      color: #7a2868;
+      font-size: 34px;
+      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+
+    .feature-text p {
+      margin: 0;
+      line-height: 1.6;
+      font-family: Arial, Helvetica, sans-serif;
+      color:#4e0022;
+    }
+
+    .feature-row.reverse {
+      flex-direction: row-reverse; 
+      justify-content: space-between; 
+    }
+
+    @media (max-width: 700px) {
+    .feature-row {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .feature-row img {
+      width: 100%;
+      max-width: 100%;
+    }
+    }
+    
+    
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <img src="logo.png">
+    <a href="index.html">HOME</a>
+    <a href="abouthimig.html">ABOUT</a>
+    <a href="contacthimig.html">CONTACT</a>
+  </nav>
+
+  <div class="banner">
+    <div>
+      <h1>Himig Rosena</h1>
+      <h3><i>The Choir's Harmonies</i></h3>
+      <p><i>Features pictures of upcoming performances & competitions during 2026</i></p>
+    </div>
+  </div>
+
+      <br><br><br>
+
+  <div class="feature-row">
+  <img src="wherethelightbegins.jpg" alt="Himig Rosena choir performing soon">
+  <div class="feature-text">
+    <p><i>For this choir's upcoming performance...</i></p>
+    <br>
+    <h3><i>Where The Light Begins</i></h3>
+    <br>
+    <p>
+      In celebration of the World Choir Day this December, let's see where the light begins, Himig Roseña and
+      the Prayer Bible Fellowship Youth Choir share the stage for love, light, and music.
+      <br><br>
+      <B>When:</B> December 12, 2026, 6:00PM
+      <br>
+      <b>Where:</b> GT TOYOTA Auditorium Asian Center, University of the Philippines - Diliman
+      <br>
+      Click <b><a href="https://www.ticketmelon.com/huni-hr-pbf/WhereTheLightBegins26">here</a></b> to avail for tickets!
+    </p>
+  </div>
+</div>
+
+<br><br>
+    <div class="chronologicalorder">
+      <h3><i>SUCCESSFUL PERFORMANCES THIS 2026</i></h3>
+      <br>
+      <p><i>in reverse chronological order</i></p>
+    </div>
+<br><br>
+
+  <div class="feature-row reverse">
+  <img src="ymcamakati.jpeg" alt="15th anniversary">
+  <div class="feature-text">
+    <p><i>From their most recent showcase...</i></p>
+    <br>
+    <h3><i>YMCA Makati Performance</i></h3>
+    <br>
+    <p>
+      <i>SOMEWHERE OVER THE RAINBOW, ROSENIAN VOICES SOAR!</i>
+      <br><br>
+      This performance was held during the 55th Anniversary of YMCA of Makati, held at the <br>
+      University of Makati on October 17. 2026.
+      <br><br>
+      This heartfelt performance brought music, warmth, and joy to the anniversary's celebration.<br>
+      Through their voices, they have shown talent, dedication, and excellence.
+    </p>
+  </div>
+</div>
+
+  <div class="feature-row">
+  <img src="haranakaymaria.png" alt="Himig Rosena performing Harana Kay Maria">
+  <div class="feature-text">
+    <p><i>Highlighted performance during the Catholic Month of the Holy Rosary...</i></p>
+    <br>
+    <h3><i>Harana Kay Maria</i></h3>
+    <br>
+    <p>
+      During October 9, Himig Rosena represented CSRM during <i><b>Harana Kay Maria</b></i>, a devotional musical event that honored the Blessed Virgin Mary. The choir rendered a live choral performance of "Ave Maria" during the event.
+    </p>
+  </div>
+  </div>
+
+  <div class="feature-row reverse">
+  <img src="wheretheheart15.jpg" alt="Himig Rosena's 15th anniversary">
+  <div class="feature-text">
+    <p><i>From their 15th anniversary...</i></p>
+    <br>
+    <h3><i>Where The Heart Is</i></h3>
+    <br>
+    <p>
+      For their 15th anniversary, Himig celebrated their 15th year through a <b>homecoming</b> in Colegio de Santa Rosa-Makati's Chapel and Multipurpose hall.
+      The celebration was open to HR alumni and HR family, past and present. Tickets included dinner, program, and concert all-in-one.
+      This celebration of theirs reflected their love for each other as friends, choir members, and family through their united voices.
+    </p>
+  </div>
+</div>
+
+  <div class="feature-row">
+  <img src="dlszsendoff.jpeg" alt="Himig Rosena performing Harana Kay Maria">
+  <div class="feature-text">
+    <p><i>Their appearance as a special guest performer...</i></p>
+    <br>
+    <h3><i>DLSZ Chorale Fundraising Concert</i></h3>
+    <br>
+    <p>
+      During DLSZ's send-off concert, Himig Rosena was featured as a special guest performer to share their exceptional musical talents and enriching the concert with a collaborative spirit of choral excellence. It was wonderfully noted by the <b><i>De La Salle Santiago Zobel School</i></b>.
+    </p>
+  </div>
+  </div>
+
+  <div class="feature-row reverse">
+  <img src="singtarlacsing.jpg" alt="Himig Rosena's competition at Sing, Tarlac Sing">
+  <div class="feature-text">
+    <p><i>Coming home as a family with a Gold C...</i></p>
+    <br>
+    <h3><i>Sing, Tarlac, Sing Choral Festival & Competition</i></h3>
+    <br>
+    <p>
+      During this festival, Himig Rosena competed under the <i>Youth & Equal Voices Category</i> and brought home two Gold-C Diplomas under their conductor Jarzhina B. Ines. The competition took place at the Tarlac City Plazuela Convention Hall, Organized by Tarlac Mannerchor in cooperation wit
+      The City Government of Tarlac. Featuring over 25 competing choirs from across the Philippines alongside a National Solo Singing Competition, they won 3rd place in their assigned category.
+    </p>
+  </div>
+</div>
+
+  <div class="feature-row">
+  <img src="pulsovarietyshow.jpg" alt="Himig Rosena performing Harana Kay Maria">
+  <div class="feature-text">
+    <p><i>Performed with Baila Rosa, Melomanic, & other special guests...</i></p>
+    <br>
+    <h3><i>PULSO: Mga Awit Mula Sa Puso</i></h3>
+    <br>
+    <p>
+      This event was a benefit concert & variety show held on March 22, 2026, from 6:00 PM to 8:00 PM at the Colegio
+      de Sta. Rosa - Makati Auditorium. Organized as a post-Valentine's and Women's Month showcase celebrating love
+      and passion, the event featured Himig Rosena performing alongside fellow campus acts <b>Baila Rosa</b> and
+      <b>Melomanic</b>, plus guest artists <b>Jay and Sandy</b> and <b>Gab Rocero</b>. Admission was priced at ₱150
+      for current CSRM students and ₱250 for alumni, family, and outside guests.
+    </p>
+  </div>
+  </div>
+
+</body>
+</html>
